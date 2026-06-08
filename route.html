@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Travel Route Map</title>
+    <link rel="stylesheet" href="route.css">
+</head>
+
+<body>
+    <header>
+        <h1 class="bounce-in">Plan Your Perfect Trip</h1>
+        <p class="fade-in">Enter your starting point and destination to see weather conditions along the way.</p>
+    </header>
+
+    <section class="route-planner">
+        <div class="input-container">
+            <input type="text" id="start" placeholder="Starting Point" class="route-input">
+            <input type="text" id="end" placeholder="Destination" class="route-input">
+            <button id="planRoute" class="route-btn">Plan Route</button>
+        </div>
+    </section>
+
+    <section id="map-container">
+        <div id="map"></div>
+    </section>
+
+    <section id="route-info">
+        <h2>Route Information</h2>
+        <div id="route-details"></div>
+    </section>
+
+    <div class="nav-buttons">
+        <a href="realtime.html">Get realtime updates</a>
+        <a href="packing.html">Packing tips</a>
+    </div>
+
+    <script src="route.js"></script>
+</body>
+
+</html>

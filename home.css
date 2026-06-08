@@ -1,0 +1,161 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f8ff;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 20px;
+    background-color: #2c3e50;
+    color: white;
+}
+
+.search-bar input {
+    padding: 10px;
+    width: 60%;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+.search-bar button {
+    padding: 10px 20px;
+    border: none;
+    background-color: #e74c3c;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+
+.search-bar button:hover {
+    transform: scale(1.05);
+}
+
+/* Forecast Preview Section */
+.forecast-preview {
+    padding: 20px;
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+}
+
+.forecast-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.forecast-card {
+    background-color: #3498db;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+    animation: bounceIn 1.5s ease;
+}
+
+.forecast-card:hover {
+    transform: scale(1.1);
+}
+
+/* Seasonal Highlights Section */
+.seasonal-highlights {
+    padding: 15px;
+    background-color: transparent;
+}
+
+.highlight-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.highlight-card {
+    background-color: white;
+    padding: 10px;
+    border-radius: 10px;
+     box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.3s;
+    text-align: center;
+}
+
+.highlight-card img {
+    width: 60%;
+    border-radius: 10px;
+}
+
+.highlight-card:hover {
+    transform: scale(1.05);
+}
+
+/* Weather Alerts Section */
+.weather-alerts {
+    padding: 20px;
+    background-color: transparent;
+    color: rgb(10, 12, 17);
+    text-align: center;
+    animation: bounce 2s ease infinite;
+}
+
+/* Navigation Buttons */
+.navigation {
+    text-align: center;
+    padding: 20px;
+}
+
+.navigation button {
+    /* padding: 10px 20px;
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.3s; */
+    display: inline-block;
+    background-color: #0372b2; /* Primary button color */
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none; /* Remove underline */
+    border-radius: 25px; /* Rounded corners */
+    font-size: 1.5rem;
+    transition: background-color 0.3s;
+    margin-top: 1rem;
+}
+
+.navigation button:hover {
+    /* transform: scale(1.05); */
+    background-color: #5689939e; /* Lighter shade on hover */
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes bounceIn {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-20px);
+    }
+    60% {
+        transform: translateY(-10px);
+    }
+}
+
+/* Video styling */
+#background-video {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 20%;
+    z-index: -1; /* Ensures the video is behind the content */
+    opacity: 0.4; /* Lightens the video for a soft background effect */
+}
+

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Travel & Weather Alerts</title>
+    <link rel="stylesheet" href="realtime.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.7.1/leaflet.css" />
+</head>
+
+<body>
+    <header>
+        <h1>Real-Time Travel & Weather Alerts</h1>
+        <p>Stay ahead of disruptions with personalized alerts for your travel destination.</p>
+        <div class="header-info">
+            <p>Get notifications for:</p>
+            
+                Severe weather changes
+                Flight delays and cancellations
+                Road closures and disruptions
+                Safety warnings in your destination
+            
+        </div>
+    </header>
+
+    <!-- Subscription Section -->
+    <section id="subscription-section">
+        <h2 class="bounceIn">Subscribe to Real-Time Alerts</h2>
+        <form id="alert-form">
+            <label for="alert-type">Select Alert Type:</label>
+            <select id="alert-type" name="alert-type">
+                <option value="weather">Weather Alerts</option>
+                <option value="flight">Flight Delays</option>
+                <option value="road">Road Closures</option>
+                <option value="safety">Safety Alerts</option>
+            </select>
+
+            <label for="destination">Enter Destination:</label>
+            <input type="text" id="destination" name="destination" placeholder="E.g., New York, USA">
+
+            <label for="travel-dates">Travel Dates:</label>
+            <input type="date" id="start-date" name="start-date" placeholder="Start Date">
+            <input type="date" id="end-date" name="end-date" placeholder="End Date">
+
+            <label for="alert-method">Preferred Notification Method:</label>
+            <select id="alert-method" name="alert-method">
+                <option value="email">Email</option>
+                <option value="sms">SMS</option>
+                <option value="app">App Notification</option>
+            </select>
+
+            <button type="submit" id="subscribe-btn" class="animated-btn">Subscribe</button>
+        </form>
+
+        <div id="confirmation-message"></div>
+    </section>
+
+    <!-- Real-Time Interactive Map -->
+    <section id="interactive-map">
+        <h2 class="slideInUp">Real-Time Weather Map & Travel Disruptions</h2>
+        <div id="map" style="height: 500px;"></div>
+        <p>Our interactive map provides up-to-date information on weather conditions, travel disruptions, and more. Use it to track severe weather patterns or potential disruptions around your destination.</p>
+    </section>
+
+    
+    <!-- Alert Details Section -->
+    <section id="alert-details">
+        <h2>Why Real-Time Alerts Matter</h2>
+        <p>Knowing what's happening in your destination can make or break your trip. Subscribe to real-time alerts for personalized updates on:</p>
+        <ul>
+            <li>Weather conditions that could delay flights or make driving unsafe</li>
+            <li>Up-to-the-minute flight delays or cancellations</li>
+            <li>Sudden road closures or traffic disruptions due to accidents or construction</li>
+            <li>Safety risks like protests, natural disasters, or other emergencies</li>
+        </ul>
+        <p>Be prepared, stay informed, and make decisions with confidence, all in real-time.</p>
+    </section>
+
+    <section id="next-page" style="text-align: center; margin-top: 2rem;">
+        <a href="packing.html" class="next-page-button">Packing Tips</a>
+    </section>
+    <br>
+    <br>
+    <header>
+        <!-- <h1>Weather Forecast for Your Destination</h1> -->
+        <a href="travel.html" class="back-button">Best travel time</a>
+    </header>
+
+
+    <script src="realtime.js"></script>
+</body>
+
+</html>
+
+   
+
+
+    

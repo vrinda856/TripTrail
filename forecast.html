@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detailed Weather Forecast</title>
+    <link rel="stylesheet" href="cast.css">
+    
+</head>
+
+<body>
+    <header>
+        <h1>Weather Forecast for Your Destination</h1>
+        <!-- <a href="index.html" class="back-button">Back to Home</a> -->
+    </header>
+
+    <!-- Current Weather Section -->
+    <section id="current-weather">
+        <h2>Current Weather</h2>
+        <div class="current-weather-section">
+            <!-- Centered Weather Icon -->
+            <div class="weather-icon">
+                
+                <img id="weather-icon" src="images/11.png" alt="Weather Icon">
+                <h1 id="temperature">28°C</h1>
+            </div>
+            <!-- Weather Info (Temperature, Condition, etc.) -->
+            <div class="weather-info">
+                <!-- <h1 id="temperature">28°C</h1> Larger temperature -->
+                <p id="condition">Sunny</p>
+                <p id="humidity">Humidity: 60%</p>
+                <p id="wind-speed">Wind: 10 km/h</p>
+                <p id="sunrise">Sunrise: 6:30 AM</p>
+                <p id="sunset">Sunset: 7:00 PM</p>
+            </div>
+        </div>
+    </section>
+    <!-- Forecast Section -->
+     <div class="fore">
+    <section id="forecast">
+        <h2>Weather Forecast</h2>
+        <div class="forecast-type">
+            <button onclick="showForecast('hourly')">Hourly</button>
+            <button onclick="showForecast('daily')">Daily</button>
+            <button onclick="showForecast('weekly')">Weekly</button>
+        </div>
+        <div id="forecast-data">
+            <!-- Forecast Data will be dynamically added here -->
+        </div>
+    </section>
+</div>
+
+    <!-- Interactive Elements -->
+    <section id="interactive">
+        <h2><center><b>Interactive Graphs</b></center></h2>
+        <div class="graph-container">
+            <canvas id="tempChart" width="400" height="100"></canvas> <!-- Graph for temperature fluctuations -->
+            <canvas id="rainChart" width="400" height="100"></canvas> <!-- Graph for chance of rain -->
+        </div>
+        <br>
+        <br>
+        <p><center>Sunrise: <span id="sunrise">6:30 AM</span> | Sunset: <span id="sunset">6:15 PM</span></center></p>
+    </section>
+    <canvas id="myChart" width="400" height="200"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        const ctx = document.getElementById('myChart').getContext('2d');
+        const myChart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: ['January', 'February', 'March', 'April', 'May', 'June', 'July'],
+                datasets: [{
+                    label: 'Temperature',
+                    data: [15, 20, 25, 30, 35, 30, 25],
+                    backgroundColor: 'rgba(255, 204, 0, 0.2)',
+                    borderColor: 'rgba(255, 204, 0, 1)',
+                    borderWidth: 4,
+                    pointBackgroundColor: 'rgba(255, 204, 0, 1)',
+                    pointBorderColor: '#fff',
+                    pointRadius: 6,
+                    pointHoverRadius: 8,
+                    fill: true
+                }]
+            },
+            options: {
+                responsive: true,
+                animation: {
+                    duration: 2000, // Smooth animation duration for chart
+                    easing: 'easeOutBounce' // Fun bounce effect
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        ticks: {
+                            color: '#000'
+                        },
+                        grid: {
+                            color: 'rgba(255, 255, 255, 0.1)'
+                        }
+                    },
+                    x: {
+                        ticks: {
+                            color: '#000'
+                        },
+                        grid: {
+                            color: 'rgba(255, 255, 255, 0.1)'
+                        }
+                    }
+                },
+                plugins: {
+                    tooltip: {
+                        backgroundColor: 'rgba(0, 0, 0, 0.7)',
+                        titleColor: '#fff',
+                        bodyColor: '#fff'
+                    },
+                    legend: {
+                        labels: {
+                            color: '#000'
+                        }
+                    },
+                    title: {
+                        display: true,
+                        text: 'Monthly Temperature',
+                        color: '#000'
+                    }
+                }
+            }
+        });
+    </script>
+
+    <!-- Advanced Forecasts -->
+    <section id="advanced-forecasts">
+        <h2><center>Advanced Forecasts</center></h2>
+        <p><center>Check weather predictions based on your activities:</center></p>
+        <br>
+        <br>
+        <div class="activities">
+            <button onclick="activityForecast('beach')">Beach</button>
+            <button onclick="activityForecast('hiking')">Hiking</button>
+            <button onclick="activityForecast('skiing')">Skiing</button>
+        </div>
+        <div id="activity-forecast-data"></div>
+        <div id="photo-gallery"></div>
+    </section>
+
+    <section id="next-page" style="text-align: center; margin-top: 2rem;">
+        <a href="travel.html" class="next-page-button">Check for travel destinations</a>
+    </section>
+    <header>
+        <!-- <h1>Weather Forecast for Your Destination</h1> -->
+        <a href="index.html" class="back-button">Back to home</a>
+    </header>
+    <!-- JavaScript -->
+    <script src="cast.js"></script>
+</body>
+
+</html>

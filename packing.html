@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Packing Tips & Assistant</title>
+    <link rel="stylesheet" href="packing.css">
+</head>
+<body>
+
+    <video autoplay muted loop id="background-video">
+        <source src="videos/v2.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- Header -->
+    <h1>Packing Assistant</h1>
+    <p>Get customized packing suggestions based on 
+        the weather forecast and season of your destination.</p>
+
+    <!-- Packing Assistant Section -->
+    <div class="packing-assistant">
+        <h2>Where are you going?</h2>
+        <p>Select your destination and we’ll recommend what to pack!</p>
+        <button onclick="showPackingSuggestions('tropical')">Tropical Destination</button>
+        <button onclick="showPackingSuggestions('arid')">Arid Destination</button>
+        <button onclick="showPackingSuggestions('temperate')">Temperate Destination</button>
+
+        <!-- Packing Suggestions Output -->
+        <div id="suggestions" class="suggestions" style="display: none;"></div>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="nav-buttons">
+        <a href="realtime.html">Back</a>
+        <a href="blog.html">Travel Blogs</a>
+    </div>
+
+    <!-- <section id="next-page" style="text-align: center; margin-top: 2rem;">
+        <a href="blog.html" class="next-page-button">Travel Blogs</a>
+    </section>  -->
+    <!-- <header>
+         <h1>Weather Forecast for Your Destination</h1> -->
+        <!-- <a href="route.html" class="back-button">See route travel</a>
+    </head> -->
+
+    <!-- Link JavaScript -->
+    <script src="packing.js"></script>
+
+</body>
+</html>

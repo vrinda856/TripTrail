@@ -1,0 +1,147 @@
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(120deg, #1e90ff, #00c6ff);
+    color: #fff;
+    text-align: center;
+    min-height: 100vh;
+}
+
+header {
+    padding: 2rem;
+    background: rgba(0, 0, 0, 0.5);
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+p {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+}
+
+/* Animations */
+@keyframes bounce-in {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes fade-in {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+h1.bounce-in {
+    animation: bounce-in 1s ease-in-out;
+}
+
+p.fade-in {
+    animation: fade-in 1.5s ease;
+}
+
+.route-planner {
+    margin: 2rem 0;
+}
+
+.input-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.route-input {
+    padding: 10px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 5px;
+    outline: none;
+    width: 250px;
+}
+
+.route-btn {
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    background-color: #ffcc00;
+    color: #1e90ff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.route-btn:hover {
+    background-color: #ff9900;
+    transform: scale(1.1);
+}
+
+#map-container {
+    margin: 2rem auto;
+    width: 80%;
+}
+
+#map {
+    width: 100%;
+    height: 400px;
+    border-radius: 10px;
+    border: 2px solid #fff;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+#route-info {
+    margin-top: 2rem;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+#route-details {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+.nav-buttons {
+    margin: 2rem 0;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.nav-buttons a {
+    background-color: #ffcc00;
+    color: #1e90ff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: all 0.3s;
+}
+
+.nav-buttons a:hover {
+    background-color: #ff9900;
+    transform: scale(1.1);
+}

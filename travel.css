@@ -1,0 +1,163 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: linear-gradient(to right, #92a5a1, #acb6e5);
+    color: #333;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    animation: fadeIn 1s;
+}
+
+h2 {
+    margin-top: 20px;
+    color: #3f72af;
+}
+
+.filter-options {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #232528;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s;
+    animation: bounce 1s infinite alternate;
+}
+
+button:hover {
+    background-color:#5e788e7b;
+}
+
+.month-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 0 auto;
+}
+
+.month {
+    background-color: #f9f9f9;
+    border: 2px solid #3f72af;
+    padding: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s;
+    border-radius: 10px;
+}
+
+.month:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#destination-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.destination-card {
+    background-color: white;
+    border: 1px solid #3f72af;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px;
+    width: 200px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.destination-card:hover {
+    transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+#image-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.destination-image {
+    margin: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.destination-image img {
+    max-width: 600px; /* You can change the size according to your design */
+    height: auto;
+    border: 2px solid #3f72af;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.destination-image img:hover {
+    transform: scale(1.1);
+}
+
+.back-button {
+    display: inline-block;
+    background-color: #469097;
+    color: white;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 1rem;
+    
+}
+
+.back-button:hover {
+    background-color: #5e788e7b;
+    color: rgba(57, 47, 47, 0.274);
+}
+
+.next-page-button,.back button {
+    display: inline-block;
+    background-color: #0372b2; /* Primary button color */
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none; /* Remove underline */
+    border-radius: 25px; /* Rounded corners */
+    font-size: 1.5rem;
+    transition: background-color 0.3s;
+    margin-top: 1rem;
+}
+
+.next-page-button:hover,.back-button:hover {
+    background-color: #5689939e; /* Lighter shade on hover */
+}

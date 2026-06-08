@@ -1,0 +1,158 @@
+/* General body styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Header styling */
+h1 {
+    font-size: 2.5em;
+    color: #2c3e50;
+    animation: bounceIn 1.5s ease-in-out;
+}
+
+p {
+    font-size: 1.2em;
+    color: #34495e;
+}
+
+/* Packing Assistant Styling */
+.packing-assistant {
+    background-color: #dff9fb;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 700px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.packing-assistant button {
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 1em;
+    animation: bounce 2s infinite;
+    transition: background-color 0.3s ease;
+}
+
+.packing-assistant button:hover {
+    background-color: #1abc9c;
+}
+
+/* Packing Suggestions Output */
+.suggestions {
+    text-align: left;
+    background-color: #ecf0f1;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px 0;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    font-size: 1.1em;
+    color: #2c3e50;
+}
+
+/* Back and Next Buttons */
+.nav-buttons {
+    margin: 20px 0;
+}
+
+.nav-buttons a {
+    background-color: #222687;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    display: inline-block;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease;
+}
+
+.nav-buttons a:hover {
+    background-color: #255970;
+}
+
+/* Animations */
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+@keyframes bounceIn {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.back-button {
+    display: inline-block;
+    background-color: #469097;
+    color: white;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 1rem;
+    
+}
+
+.back-button:hover {
+    background-color: #4a87845a;
+    color: black;
+}
+
+.next-page-button,.back button {
+    display: inline-block;
+    background-color: #0372b2; /* Primary button color */
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none; /* Remove underline */
+    border-radius: 25px; /* Rounded corners */
+    font-size: 1.5rem;
+    transition: background-color 0.3s;
+    margin-top: 1rem;
+}
+
+.next-page-button:hover,.back-button:hover {
+    background-color: #5689939e; /* Lighter shade on hover */
+}
+
+/* Video styling */
+#background-video {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 20%;
+    z-index: -1; /* Ensures the video is behind the content */
+    opacity: 0.4; /* Lightens the video for a soft background effect */
+}
+
+/* Content section styling */
+.content {
+    position: relative;
+    z-index: 10; /* Bring content to the front */
+    color: #fff; /* Text color white to stand out against video */
+    text-align: center;
+    padding: 50px 20px;
+}
+

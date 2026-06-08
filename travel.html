@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Best Travel Times</title>
+    <link rel="stylesheet" href="travel.css">
+</head>
+<body>
+    <header>
+        <h1>Best Travel Times</h1>
+        <p>Discover the best months to visit various destinations!</p>
+    </header>
+
+    <!-- Filters Section -->
+    <section id="filters">
+        <h2>Filter by Weather Conditions</h2>
+        <div class="filter-options">
+            <button onclick="filterDestinations('warm')">Warm</button>
+            <button onclick="filterDestinations('sunny')">Sunny</button>
+            <button onclick="filterDestinations('no-rain')">No Rain</button>
+        </div>
+    </section>
+
+    <!-- Calendar Section -->
+    <section id="calendar">
+        <h2>Best Months to Travel</h2>
+        <div class="month-grid">
+            <!-- Sample months -->
+            <div class="month" data-weather="sunny" onclick="showDestinations('January')">January</div>
+            <div class="month" data-weather="warm" onclick="showDestinations('February')">February</div>
+            <div class="month" data-weather="no-rain" onclick="showDestinations('March')">March</div>
+            <div class="month" data-weather="sunny" onclick="showDestinations('April')">April</div>
+            <div class="month" data-weather="warm" onclick="showDestinations('May')">May</div>
+            <div class="month" data-weather="no-rain" onclick="showDestinations('June')">June</div>
+            <div class="month" data-weather="sunny" onclick="showDestinations('July')">July</div>
+            <div class="month" data-weather="warm" onclick="showDestinations('August')">August</div>
+            <div class="month" data-weather="no-rain" onclick="showDestinations('September')">September</div>
+            <div class="month" data-weather="sunny" onclick="showDestinations('October')">October</div>
+            <div class="month" data-weather="warm" onclick="showDestinations('November')">November</div>
+            <div class="month" data-weather="no-rain" onclick="showDestinations('December')">December</div>
+        </div>
+    </section>
+
+    <!-- Suggested Destinations -->
+    <section id="suggestions">
+        <h2>Suggested Destinations</h2>
+        <div id="destination-list">
+            <!-- Destination cards will be populated here -->
+        </div>
+        <div id="image-gallery">
+        <!-- Images will be populated here -->
+    </div>
+    </section>
+    <section id="next-page" style="text-align: center; margin-top: 2rem;">
+        <a href="realtime.html" class="next-page-button">Real time updates</a>
+    </section>
+    
+    <header>
+        <!-- <h1>Weather Forecast for Your Destination</h1> -->
+        <a href="forecast.html" class="back-button">Back to forecast</a>
+    </header>
+
+    <script src="travel.js"></script>
+</body>
+</html>

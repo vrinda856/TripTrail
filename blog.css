@@ -1,0 +1,189 @@
+/* General Styles */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f4f9;
+    color: #2c3e50;
+}
+
+header {
+    background-color: #1abc9c;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    animation: bounceIn 1.5s ease-in-out;
+}
+
+.blog-title {
+    font-size: 3em;
+    margin-bottom: 0;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5em;
+    margin: 40px 0;
+    color: #2980b9;
+}
+
+/* Article Cards */
+.article-cards {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.article-card {
+    background-color: #fff;
+    width: 30%;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s;
+}
+
+.article-card:hover {
+    transform: translateY(-10px);
+}
+
+.read-more {
+    display: inline-block;
+    margin-top: 15px;
+    color: #e74c3c;
+    text-decoration: none;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+/* Destination Spotlights */
+.spotlight-cards {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.spotlight-card {
+    width: 30%;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.spotlight-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* Interviews */
+.interview-cards {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.interview-card {
+    background-color: #fff;
+    width: 30%;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s;
+}
+
+.interview-card:hover {
+    transform: scale(1.05);
+}
+
+.nav-buttons {
+    display: flex;
+    justify-content: center;
+    margin: 40px 0;
+}
+
+.nav-buttons a {
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    margin: 10px;
+    border-radius: 5px;
+    font-size: 1.2em;
+    transition: background-color 0.3s ease;
+}
+
+.nav-buttons a:hover {
+    background-color: #2980b9;
+}
+
+/* Animations */
+@keyframes bounceIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.back-button {
+    display: inline-block;
+    background-color: #469097;
+    color: white;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 1rem;
+    
+}
+
+.back-button:hover {
+    background-color: #4a87845a;
+    color: black;
+}
+
+.next-page-button,.back button {
+    display: inline-block;
+    background-color: #0372b2; /* Primary button color */
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none; /* Remove underline */
+    border-radius: 25px; /* Rounded corners */
+    font-size: 1.5rem;
+    transition: background-color 0.3s;
+    margin-top: 1rem;
+}
+
+.next-page-button:hover,.back-button:hover {
+    background-color: #5689939e; /* Lighter shade on hover */
+}
+
+/* Video styling */
+/* #background-video {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    min-width: 100%;
+    min-height: 20%;
+    z-index: -1; /* Ensures the video is behind the content */
+    /* opacity: 0.4; Lightens the video for a soft background effect */
+ 
+    .spotlight-card img {
+        width: 100%;   /* Ensure image takes full width of card */
+        height: auto;  /* Maintain aspect ratio */
+        border-radius: 8px;  /* Rounded corners */
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);  /* Add subtle shadow */
+    }
+
+   
